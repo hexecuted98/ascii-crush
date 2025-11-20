@@ -5,6 +5,8 @@
 
 > ASCII Crush adalah game puzzle bergaya match-3 berbasis console, di mana pemain menukar tile ASCII untuk mencocokkan tiga atau lebih simbol yang sama. Kumpulkan skor, hilangkan gem, dan teruskan hingga tidak ada gerakan tersisa. Tampilan sederhana, gameplay cepat dan adiktif.
 
+![gambar](image.png)
+
 <video controls width="500">
   <source src="sr.mp4" type="video/mp4">
 </video>
