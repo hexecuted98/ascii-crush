@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.16)
+project(ascii_crush LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+set(SRC_DIR "src")
+set(INCLUDE_DIR "${SRC_DIR}/include")
+
+include_directories(${INCLUDE_DIR})
+
+file(GLOB PROJECT_SOURCES
+    "${SRC_DIR}/*.cpp"
+)
+
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_SOURCE_DIR}/bin)
+
+add_executable(ascii-crush ${PROJECT_SOURCES})

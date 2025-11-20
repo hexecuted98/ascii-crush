@@ -1,0 +1,20 @@
+# .clang-tidy
+Checks: >
+*,-clang-analyzer-alpha*,
+bugprone-*,
+modernize-*,
+performance-*,
+readability-*,
+portability-*,
+cppcoreguidelines-*
+WarningsAsErrors: ''
+HeaderFilterRegex: '.*'
+AnalyzeTemporaryDtors: true
+FormatStyle: none
+CheckOptions:
+- key: modernize-use-nullptr.NullMacros
+value: 'NULL'
+- key: performance-for-range-copy.WarnOnLargeFunctions
+value: 'true'
+- key: readability-identifier-naming.VariableCase
+value: camelBack
